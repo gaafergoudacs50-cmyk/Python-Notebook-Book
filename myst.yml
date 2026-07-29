@@ -1,0 +1,89 @@
+version: 1
+
+project:
+  id: python-notebook-book
+  title: Python Notebook Book
+  description: A complete collection of Python Jupyter Notebooks from beginner to advanced topics.
+  keywords:
+    - Python
+    - Jupyter
+    - Notebook
+    - Programming
+    - Data Science
+    - Scientific Computing
+  authors:
+    - name: Gaafer Gouda
+
+  github: gaafergoudacs50-cmyk/Python-Notebook-Book
+
+site:
+  title: Python Notebook Book
+  template: book-theme
+
+  options:
+    folders: true
+
+  url: https://gaafergoudacs50-cmyk.github.io/Python-Notebook-Book
+
+  settings:
+    favicon: favicon.ico
+
+toc:
+
+  - file: index.md
+
+
+  - title: Lecture 1 - General Codes
+    children:
+      - file: lec01_general_codes/01_python_environment_setup.ipynb
+      - file: lec01_general_codes/02_hello_world.ipynb
+      - file: lec01_general_codes/03_python_literals.ipynb
+      - file: lec01_general_codes/04_python_statement_comments.ipynb
+      - file: lec01_general_codes/05_python_variables_and_constants.ipynb
+      - file: lec01_general_codes/06_python_data_types.ipynb
+      - file: lec01_general_codes/07_python_type_conversion.ipynb
+      - file: lec01_general_codes/08_python_input_output_import.ipynb
+      - file: lec01_general_codes/09_python_operators.ipynb
+      - file: lec01_general_codes/10_python_string.ipynb
+      - file: lec01_general_codes/11_python_string_part2.ipynb
+
+
+  - title: Lecture 2 - Flow Control
+    children:
+      - file: lec02_if_for_codes/01_python_if_statement.ipynb
+      - file: lec02_if_for_codes/02_python_if_else_statement.ipynb
+      - file: lec02_if_for_codes/03_python_if_elif_else_statement.ipynb
+      - file: lec02_if_for_codes/04_python_flow_control_statement.ipynb
+      - file: lec02_if_for_codes/05_python_nested_if_statement.ipynb
+      - file: lec02_if_for_codes/06_python_for_loop.ipynb
+      - file: lec02_if_for_codes/07_python_while_loop.ipynb
+      - file: lec02_if_for_codes/08_python_break_continue_pass_statements.ipynb
+      - file: lec02_if_for_codes/09_flow_control_exercises.ipynb
+      - file: lec02_if_for_codes/10_lec2_assignment.ipynb
+
+
+  - title: Lecture 3 - Data Types
+    children:
+      - file: lec03_data_types/01_python_list.ipynb
+      - file: lec03_data_types/02_python_tuple.ipynb
+      - file: lec03_data_types/03_python_sets.ipynb
+      - file: lec03_data_types/04_python_dictionary.ipynb
+      - file: lec03_data_types/05_exercises_datatypes.ipynb
+
+
+  - title: Lecture 4 - Functions and Files
+    children:
+      - file: lec04_functions_files/01_python_functions.ipynb
+      - file: lec04_functions_files/02_python_file_exception.ipynb
+      - file: lec04_functions_files/03_python_exceptions_handling.ipynb
+      - file: lec04_functions_files/04_python_file_input_output.ipynb
+      - file: lec04_functions_files/05_function_exercises.ipynb
+
+
+  - title: Lecture 5 - Object-Oriented Programming
+    children:
+      - file: lec05_oop/01_python_oops_concepts.ipynb
+      - file: lec05_oop/02_python_classes_and_objects.ipynb
+      - file: lec05_oop/03_python_inheritance.ipynb
+      - file: lec05_oop/04_python_operator_overloading.ipynb
+      - file: lec05_oop/05_self_in_python_demystified.ipynb
